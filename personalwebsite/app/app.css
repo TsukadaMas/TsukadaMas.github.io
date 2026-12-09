@@ -869,6 +869,12 @@ button:focus-visible {
   font-size: 0.9rem;
 }
 
+.care-card h3.care-subsection-divider {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
 .care-card p,
 .care-card li,
 .care-meals dd {
