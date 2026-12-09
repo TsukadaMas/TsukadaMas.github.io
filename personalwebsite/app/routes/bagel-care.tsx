@@ -71,10 +71,12 @@ export default function BagelCare() {
               </dl>
               <h3>Food storage</h3>
               <ul>
-                <li>Wet cans: middle metal-rack shelf by the water filter.</li>
-                <li>Lids: top shelf of the black metal rack.</li>
-                <li>Kibble: jar above the wet food.</li>
-                <li>Extra: cupboard with the plates; use the “60/40” jar first.</li>
+                <li>
+                  His current kibble and the extra wet food tin are on the metal
+                  rack, third from the top.
+                </li>
+                <li>Lids: same spot as the wet food and kibble.</li>
+                <li>Extra: cupboard with the plates; use the “80/20” jar first.</li>
               </ul>
               <p>
                 <strong>Water:</strong> Top up the filter below the marked fill
@@ -98,9 +100,9 @@ export default function BagelCare() {
               <h2 id="litter-title">Litter</h2>
               <ul>
                 <li>Clean the litter box once a day; nighttime is preferable.</li>
-                <li>Extra litter is stored under the sink.</li>
                 <li>Bagel mostly uses the litter box in the washroom.</li>
                 <li>Poop bags are in the dresser marked with a triangle (△).</li>
+                <li>Extra litter is stored under the sink.</li>
               </ul>
             </section>
 
@@ -113,23 +115,29 @@ export default function BagelCare() {
               <button
                 className="care-card-advance"
                 type="button"
-                aria-label="Show next care card: Toys and supplies"
+                aria-label="Show next care card: Medical and cleaning"
                 disabled={activeCard !== 2 || isFlipping}
                 onClick={() => setIsFlipping(true)}
               />
               <h2 id="play-title">Treats &amp; playtime</h2>
+              <h3>Treats</h3>
               <ul>
                 <li>You can give Bagel 1 Churu from the cat jar.</li>
                 <li>You can also give him 2–5 treats from the drawer marked with a triangle (△).</li>
+              </ul>
+              <h3 className="care-subsection-divider">Playtime</h3>
+              <ul>
                 <li>Try playing with him for a couple of minutes.</li>
                 <li>His favourite toys are the mouse on a string and the laser pointer.</li>
                 <li>The laser pointer is on the pinboard.</li>
+                <li>Toys are in the boxes marked with a square (□).</li>
+                <li>Leave a few toys out for Bagel before you leave, and rotate the toys you leave out.</li>
               </ul>
             </section>
 
             <section
               className={cardClassName(3)}
-              aria-labelledby="supplies-title"
+              aria-labelledby="medical-title"
               aria-hidden={activeCard !== 3}
               onAnimationEnd={() => finishFlip(3)}
             >
@@ -140,14 +148,15 @@ export default function BagelCare() {
                 disabled={activeCard !== 3 || isFlipping}
                 onClick={() => setIsFlipping(true)}
               />
-              <h2 id="supplies-title">Toys &amp; supplies</h2>
+              <h2 id="medical-title">Medical &amp; cleaning</h2>
               <ul>
-                <li>Toys are in the boxes marked with a square (□).</li>
-                <li>Leave a few toys out for Bagel before you leave, and rotate the toys you leave out.</li>
                 <li>
                   The medkit and cleaning supplies are in the box marked with
-                  an X (X). This includes hairbrushes, nail clippers, and his
-                  collar.
+                  a plus sign (+). This includes hairbrushes, nail clippers,
+                  and his collar.
+                </li>
+                <li>
+                  His veterinarian is VCA Canada Pretoria Animal Hospital.
                 </li>
               </ul>
             </section>
