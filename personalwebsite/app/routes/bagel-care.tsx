@@ -102,6 +102,7 @@ export default function BagelCare() {
                 <li>Clean the litter box once a day; nighttime is preferable.</li>
                 <li>Bagel mostly uses the litter box in the washroom.</li>
                 <li>Poop bags are in the dresser marked with a triangle (△).</li>
+                <li>Put used poop bags in the Litter Genie.</li>
                 <li>Extra litter is stored under the sink.</li>
               </ul>
             </section>
