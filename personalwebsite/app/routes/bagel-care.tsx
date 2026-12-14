@@ -76,7 +76,7 @@ export default function BagelCare() {
                   rack, third from the top.
                 </li>
                 <li>Lids: same spot as the wet food and kibble.</li>
-                <li>Extra: cupboard with the plates; use the “80/20” jar first.</li>
+                <li>Extra: cupboard with the plates</li>
               </ul>
               <p>
                 <strong>Water:</strong> Top up the filter below the marked fill
